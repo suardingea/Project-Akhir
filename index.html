@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXORIA STUDIO - Abadikan Setiap Momen Anda</title>
+    <link rel="stylesheet" href="pixoria-style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">📸 PIXORIA STUDIO</div>
+    
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" aria-label="Toggle Navigation" onclick="toggleMenu()">
+                ☰
+            </button>
+    
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#pricing">Harga</a></li>
+                <li><a href="#studio">Studio</a></li>
+                <li><a href="#team">Tim</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>PIXORIA STUDIO</h1>
+        <p class="tagline">ABADIKAN SETIAP MOMEN ANDA,
+            Di PIXORIA STUDIO<br>
+            KAMI HADIR UNTUK MENCIPTAKAN  PENGALAMAN FOTOGRAFI YANG NYAMA,MENYENANGKAN,
+            DAN TAK TERLUPAKAN BAGI SETIAP PELANGGAN.
+        </p>
+        <a href="#services" class="cta-button">Lihat Layanan Kami</a>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vision-mission fade-in" id="about">
+        <h2 class="section-title">Visi, Misi & Tujuan</h2>
+        <div class="vm-grid">
+            <div class="vm-card">
+                <h3>🎯 Visi</h3>
+                <p>Menyediakan jasa fotografi dan editing foto yang bersifat kreatif, inovatif yang bertujuan untuk mengabadikan setiap moment.</p>
+            </div>
+            </div>
+            <div class="vm-card">
+                <h3>🚀 Misi</h3>
+                <ul>
+                    <li>Menyediakan layanan fotografi dan editing foto profesional untuk acara, potret pribadi dan
+                        kebutuhan komersial</li>
+                    <li>Mengutamakan kualitas, kreativitas yang inovatif</li>
+                    <li>Menjalin hubungan yang baik dengan klien dengan memberikan pelayanan yang ramah, responsif dan
+                        terpercaya</li>
+                    <li>Mengikuti setiap perkembangan trend yang up-to-date</li>
+                </ul>
+            </div>
+            <div class="vm-card">
+                <h3>🎖️ Tujuan</h3>
+                <ul>
+                    <li>Memberikan layanan terbaik kepada setiap pelanggan</li>
+                    <li>Menciptakan pengalaman fotografi dan editing yang berbeda, yang mampu mengabadikan setiap momen
+                        secara unik dan berkesan</li>
+                    <li>Memperluas jangkauan Pixoria studio secara internasional</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services fade-in" id="services">
+        <h2 class="section-title">Layanan Kami</h2>
+        <div class="services-grid">
+            <div class="service-card1">
+                <div class="service-icon"></div>
+                <h3>Acara & Event</h3>
+                <ul>
+                    <li> Pernikahan</li>
+                    <li> Ulang Tahun</li>
+                    <li> Wisuda</li>
+                    <li> Gathering</li>
+                    <li> Paket dokumentasi penuh atau sesi singkat</li>
+                </ul>
+            </div>
+            <div class="service-card2">
+                <div class="service-icon"></div>
+                <h3>Potret Pribadi & Keluarga</h3>
+                <ul>
+                    <li> Potret keluarga</li>
+                    <li> Pasangan</li>
+                    <li> Newborn</li>
+                    <li> Pre-wedding</li>
+                </ul>
+            </div>
+            <div class="service-card3">
+                <div class="service-icon"></div>
+                <h3>Fotografi Produk & Komersial</h3>
+                <ul>
+                    <li> Produk e-commerce</li>
+                    <li> Katalog</li>
+                    <li>Iklan dan promosi</li>
+                    <li> Media sosial</li>
+                </ul>
+            </div>
+            <div class="service-card4">
+                <div class="service-icon"></div>
+                <h3>Layanan Editing Profesional</h3>
+                <ul>
+                    <li> Koreksi warna, pencahayaan, kontras</li>
+                    <li> Retouch wajah atau objek</li>
+                    <li> Manipulasi foto dan compositing kreatif</li>
+                    <li> Konten visual untuk media sosial</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing fade-in" id="pricing">
+        <h2 class="section-title">Paket & Harga</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Basic Portrait</h3>
+                <div class="price">Rp 250.000</div>
+                <p class="price-description">1 sesi foto, 2 jam<br>10 hasil edit berkualitas tinggi</p>
+                <button class="price-button" onclick="bookNow('Basic Portrait')">Pesan Sekarang</button>
+            </div>
+            <div class="price-card featured">
+                <h3>Family & Couple</h3>
+                <div class="price">Rp 450.000</div>
+                <p class="price-description">3 jam sesi foto<br>20 hasil foto profesional</p>
+                <button class="price-button" onclick="bookNow('Family & Couple')">Pesan Sekarang</button>
+            </div>
+            <div class="price-card">
+                <h3>Event/Wedding</h3>
+                <div class="price">Rp 1.500.000</div>
+                <p class="price-description">Full day coverage<br>50-100 hasil edit premium</p>
+                <button class="price-button" onclick="bookNow('Event/Wedding')">Pesan Sekarang</button>
+            </div>
+            <div class="price-card">
+                <h3>Product/Commercial</h3>
+                <div class="price">Rp 1.000.000</div>
+                <p class="price-description">10-20 produk<br>Editing profesional siap pakai</p>
+                <button class="price-button" onclick="bookNow('Product/Commercial')">Pesan Sekarang</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods -->
+    <section class="payment fade-in" id="payment">
+        <h2 class="section-title">Metode Pembayaran</h2>
+        <div class="payment-grid">
+            <div class="payment-card person1">
+                <h3>🏦 Transfer Bank</h3>
+                <div class="payment-item">
+                    <strong>Bank Mandiri</strong>
+                    <span>1070019677543</span>
+                </div>
+                <div class="payment-item">
+                    <strong>SeaBank</strong>
+                    <span>901285989271</span>
+                </div>
+                <div class="payment-item">
+                    <strong>Bank BRI</strong>
+                    <span>528601039459530</span>
+                </div>
+            </div>
+            <div class="payment-card person2">
+                <h3>💳 E-Wallet</h3>
+                <div class="payment-item">
+                    <strong>DANA</strong>
+                    <span>081381455645</span>
+                </div>
+                <div class="payment-item">
+                    <strong>GoPay</strong>
+                    <span>081381455645</span>
+                </div>
+                <div class="payment-item">
+                    <strong>OVO</strong>
+                    <span>081381455645</span>
+                </div>
+            </div>
+            <div class="payment-card person3">
+                <h3>💵 Cash</h3>
+                <div class="payment-item">
+                    <strong>Pembayaran Tunai</strong>
+                    <span>Langsung di studio kami</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Studio Features -->
+    <section class="feature-card fc1" id="studio">
+        <div class="container"></div>
+        <h2 class="section-title">Fasilitas Studio</h2>
+        <div class="features-grid">
+            <div class="feature-card fc1">
+                <div class="feature-icon"></div>
+                <h3>Zona Pemotretan</h3>
+                <p>Pencahayaan profesional, background variatif, dan ruang yang luas untuk berbagai konsep foto</p>
+            </div>
+            <div class="feature-card fc2">
+                <div class="feature-icon"></div>
+                <h3>Area Persiapan Klien</h3>
+                <p>Tempat makeup dan persiapan yang nyaman agar klien siap tampil maksimal</p>
+            </div>
+            <div class="feature-card fc3">
+                <div class="feature-icon"></div>
+                <h3>Ruang Kelas & Workshop</h3>
+                <p>Fasilitas untuk belajar fotografi dan editing bagi siapa saja yang ingin meningkatkan skill</p>
+            </div>
+            <div class="feature-card fc4">
+                <div class="feature-icon"></div>
+                <h3>Penyimpanan Peralatan</h3>
+                <p>Area aman dan tertata rapi untuk semua perlengkapan fotografi profesional</p>
+            </div>
+            <div class="feature-card fc5">
+                <div class="feature-icon"></div>
+                <h3>Kasir & Lounge</h3>
+                <p>Tempat pelanggan bisa melakukan pembayaran dan menunggu dengan nyaman sebelum sesi foto</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team fade-in" id="team">
+        <h2 class="section-title">Tim Kami</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="Img/WhatsApp Image 2025-11-19 at 20.36.43_df956278.jpg" alt="Ana Safitri Manullang">
+                <h3>Ana Safitri Manullang</h3>
+                <p>Co-Founder</p>
+            </div>
+            <div class="team-card">
+                <img src="Img/WhatsApp Image 2025-11-19 at 20.35.20_ed292d1a.jpg" alt="Tripebriana Saragih">
+                <h3>Tripebriana Saragih</h3>
+                <p>Co-Founder</p>
+            </div>
+            <div class="team-card">
+                <img src="Img/WhatsApp Image 2025-11-19 at 20.45.39_b15ddca1.jpg" alt="Junimawati Harefa">
+                <h3>Junimawati Harefa</h3>
+                <p>Co-Founder</p>
+            </div>
+            <div class="team-card">
+            <img src="Img/WhatsApp Image 2025-11-19 at 20.32.37_1917d846.jpg" alt="Marta Simarmata">
+                <h3>Marta Simarmata</h3>
+                <p>Co-Founder</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact fade-in" id="contact">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <div class="icon">📱</div>
+                <h3>WhatsApp</h3>
+                <p>0838-9375-9714</p>
+            </div>
+            <div class="contact-item">
+                <div class="icon">📧</div>
+                <h3>Email</h3>
+                <p>info@pixoriastudio.com</p>
+            </div>
+            <div class="contact-item">
+                <div class="icon">📍</div>
+                <h3>Lokasi</h3>
+                <p>Studio Fotografi Pixoria<br>Jl. Kreatif No. 123</p>
+            </div>
+            <div class="contact-item">
+                <div class="icon">⏰</div>
+                <h3>Jam Operasional</h3>
+                <p>Senin - Jum: 08.00 - 21.00<br>Minggu: By Appointment</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PIXORIA STUDIO - Abadikan Setiap Momen Anda</p>
+        <p>Dibuat oleh: Marta Simarmata, Tripebriana Saragih, Junimawati Harefa, Ana Safitri Manullang</p>
+    </footer>
+
+    <script src="pixoria-script.js"></script>
+</body>
+
+</html>
