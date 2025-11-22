@@ -1,4 +1,3 @@
-// ===============================
 // MOBILE MENU TOGGLE
 // ===============================
 function toggleMenu() {
@@ -84,7 +83,7 @@ function initStudioAnimations() {
 // BOOK NOW -> WHATSAPP
 // ===============================
 function bookNow(packageName) {
-    const phoneNumber = '083893759714';
+    const phoneNumber = '+6283893759714';
     const message = encodeURIComponent(
         `Halo PIXORIA STUDIO! Saya tertarik dengan paket "${packageName}". Mohon informasi lebih lanjut.`
     );
