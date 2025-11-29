@@ -344,7 +344,7 @@ section {
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 3rem;
-    color: blue;
+    color: darkgreen;
     position: relative;
 }
 
@@ -360,7 +360,7 @@ section {
 
 /* Vision Mission */
 .vision-mission {
-    background: url("Img/ChatGPT Image 20 Nov 2025, 18.23.44.png") 
+    background: url("Img/Picture1.jpg") 
         no-repeat center center/cover;
     padding: 80px 20px;
     position: relative;
@@ -469,9 +469,8 @@ section {
 }
 
 
-/* Services */
 .services {
-    background: url("Img/OIP (2).webp") no-repeat center center/cover;
+    background: url("Img/ChatGPT Image 20 Nov 2025, 18.23.44.png") no-repeat center center/cover;
     background-size: cover;
     color: white;
     border-radius: 20px;
@@ -501,13 +500,11 @@ section {
 
 /* ============================================
    ALL SERVICE CARD + ANIMASI 
-   (INI BAGIAN YANG MEMBUAT POSISI TERLIHAT)
    ============================================ */
 .service-card1,
 .service-card2,
 .service-card3,
 .service-card4 {
-    /* ← SUDAH DITAMBAHKAN */
     position: relative;
     background-size: 150%;
     border-radius: 20px;
@@ -517,14 +514,13 @@ section {
     overflow: hidden;
     transition: all 0.3s ease-in-out;
 
-    /* ✨ ANIMASI GERAK + ZOOM ✨ */
     animation: bgMove 18s ease-in-out infinite alternate,
         bgZoom 12s ease-in-out infinite alternate;
 }
 
 /* Background masing-masing card */
 .service-card1 {
-    background: url("Img/OIP (4).webp") no-repeat center center;
+    background: url("Img/OIP (12).webp") no-repeat center center;
 }
 
 .service-card2 {
@@ -561,26 +557,49 @@ section {
     }
 }
 
-/* Overlay gradient */
+/* ============================================
+   BLUR + OVERLAY RINGAN (supaya teks terang)
+   ============================================ */
+
+/* Layer blur */
 .service-card1::before,
 .service-card2::before,
 .service-card3::before,
 .service-card4::before {
-    /* ← SUDAH DITAMBAHKAN */
-    content: '';
+    content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
-    opacity: 0;
-    transition: opacity 0.3s;
+    background-image: inherit;
+    background-size: inherit;
+    background-position: center;
+    filter: blur(3px);
+    /* 🔥 Blur lembut */
+    opacity: 0.85;
+    /* 🔥 Gambar tetap terlihat */
+    transform: scale(1.15);
     z-index: 0;
 }
 
-.service-card1:hover::before,
-.service-card2:hover::before,
-.service-card3:hover::before,
-.service-card4:hover::before {
-    opacity: 1;
+/* Overlay gelap tipis */
+.service-card1::after,
+.service-card2::after,
+.service-card3::after,
+.service-card4::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    /* 🔥 Gelap sedang */
+    z-index: 1;
+}
+
+/* Konten agar tetap di atas blur */
+.service-card1>*,
+.service-card2>*,
+.service-card3>*,
+.service-card4>* {
+    position: relative;
+    z-index: 2;
 }
 
 /* Hover effect */
@@ -592,15 +611,19 @@ section {
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
 }
 
+/* ============================================
+   TEKS & LIST SUPAYA LEBIH TERANG
+   ============================================ */
 .service-icon {
     font-size: 3rem;
     margin-bottom: 1rem;
 }
 
 .service-card h3 {
-    color: #1a1a1a;
-    font-size: 1.5rem;
+    color: #ffffff;
+    font-size: 1.7rem;
     margin-bottom: 1rem;
+    font-weight: 700;
 }
 
 .service-card ul {
@@ -610,8 +633,8 @@ section {
 
 .service-card li {
     padding: 0.5rem 0;
-    color: #666;
-    border-bottom: 1px solid #f0f0f0;
+    color: #f5f5f5;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 .service-card li:last-child {
@@ -981,7 +1004,6 @@ section {
     }
 }
 
-/* ANIMASI BACKGROUND BERGERAK */
 @keyframes moveBg {
     0% {
         background-position: center;
@@ -1011,23 +1033,25 @@ section {
 
 /* TITLE */
 .feature-card h3 {
-    color: darksalmon;
+    color: aqua;
     font-size: 1.4rem;
     margin-bottom: 0.5rem;
 }
 
 /* PARAGRAF */
 .feature-card p {
-    color: aqua;
+    color: white;
 }
 
-/* === BACKGROUND UNTUK SETIAP CARD === */
+/* ============================================
+   FC1–FC5 ORIGINAL BACKGROUND
+   ============================================ */
 .fc1 {
     background: url("Img/OIP (13).webp") center/cover no-repeat;
 }
 
 .fc2 {
-    background: url("Img/OIP (9).webp") center/cover no-repeat;
+    background: url("Img/OIP (11).webp") center/cover no-repeat;
 }
 
 .fc3 {
@@ -1039,10 +1063,65 @@ section {
 }
 
 .fc5 {
-    background: url("Img/download (4).webp") center/cover no-repeat;
+    background: url("Img/OIP (15).webp") center/cover no-repeat;
 }
 
-/*=== Team Section ===*/
+/* ============================================
+   TAMBAHAN: BLUR PREMIUM TANPA MENGGANGGU ANIMASI
+   ============================================ */
+.fc1,
+.fc2,
+.fc3,
+.fc4,
+.fc5 {
+    position: relative;
+    overflow: hidden;
+}
+
+/* BLUR LEMBUT */
+.fc1::before,
+.fc2::before,
+.fc3::before,
+.fc4::before,
+.fc5::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    /* memakai gambar original */
+    background-size: inherit;
+    background-position: inherit;
+    filter: blur(2px);
+    /* ⭐ blur lembut */
+    transform: scale(1.15);
+    /* sedikit zoom supaya blur rapi */
+    z-index: 0;
+}
+
+/* OVERLAY (tipis agar gambar masih terlihat) */
+.fc1::after,
+.fc2::after,
+.fc3::after,
+.fc4::after,
+.fc5::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    /* ⭐ gelap tipis */
+    z-index: 1;
+}
+
+/* Konten tetap di atas blur */
+.fc1>*,
+.fc2>*,
+.fc3>*,
+.fc4>*,
+.fc5>* {
+    position: relative;
+    z-index: 2;
+}
+
 /* ===============================
    TEAM SECTION
    =============================== */
