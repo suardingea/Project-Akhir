@@ -358,17 +358,18 @@ section {
     border-radius: 2px;
 }
 
-/* Vision Mission */
+/* ============================================
+   TENTANG KAMI (DULUNYA VISION MISSION)
+   ============================================ */
 .vision-mission {
-    background: url("Img/Picture1.jpg") 
-        no-repeat center center/cover;
+    background: url("Img/Picture1.jpg") no-repeat center center/cover;
     padding: 80px 20px;
     position: relative;
     color: #fff;
     overflow: hidden;
 }
 
-/* Overlay Gelap */
+/* Overlay gelap */
 .vision-mission::before {
     content: "";
     position: absolute;
@@ -382,17 +383,43 @@ section {
     z-index: 2;
 }
 
-/* Judul Section */
+/* ============================================
+   JUDUL: TENTANG KAMI — ANIMASI & ALL CAPS
+   ============================================ */
 .section-title {
     text-align: center;
-    font-size: 2.5rem;
+    font-size: 2.8rem;
     margin-bottom: 40px;
-    font-weight: 700;
+    font-weight: 800;
     color: #00eaff;
-    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    text-transform: uppercase;
+
+    animation: slideGlow 1.6s ease forwards;
+    opacity: 0;
 }
 
-/* Grid Layout */
+/* Animasi judul */
+@keyframes slideGlow {
+    0% {
+        opacity: 0;
+        transform: translateY(-25px);
+        text-shadow: 0 0 0 rgba(0, 255, 255, 0);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(0);
+        text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    }
+
+    100% {
+        text-shadow: 0 0 30px rgba(0, 255, 255, 0.8);
+    }
+}
+
+/* ============================================
+   GRID
+   ============================================ */
 .vm-grid {
     margin-top: 40px;
     display: grid;
@@ -400,7 +427,7 @@ section {
     gap: 30px;
 }
 
-/* Card TANPA BULAT — modern elegan */
+/* Card Glassmorphism Elegan */
 .vm-card {
     background: rgba(255, 255, 255, 0.12);
     padding: 25px;
@@ -410,33 +437,25 @@ section {
     border: 1px solid rgba(255, 255, 255, 0.25);
     backdrop-filter: blur(8px);
 
-    box-shadow: 
+    box-shadow:
         0 8px 25px rgba(0, 0, 0, 0.25),
         0 0 15px rgba(0, 255, 255, 0.25);
 
     transition: 0.3s ease;
 }
 
-/* Hover */
+/* Hover effect */
 .vm-card:hover {
     transform: translateY(-10px);
     box-shadow:
         0 15px 45px rgba(0, 0, 0, 0.4),
-        0 0 25px rgba(0, 255, 255, 0.4);
-}
-
-/* Judul Card */
-.vm-card h3 {
-    color: #00eaff;
-    font-size: 1.6rem;
-    margin-bottom: 15px;
-    font-weight: bold;
+        0 0 25px rgba(0, 255, 255, 0.45);
 }
 
 /* Paragraf */
 .vm-card p {
     font-size: 1rem;
-    line-height: 1.5rem;
+    line-height: 1.55rem;
     color: #e6ffff;
 }
 
@@ -451,12 +470,11 @@ section {
     color: #dffbff;
 }
 
-/* Bullet custom */
 .vm-card li::marker {
     color: #00eaff;
 }
 
-/* Animasi Fade In */
+/* Fade-In Global */
 .fade-in {
     opacity: 0;
     animation: fadeIn 1.2s ease-out forwards;
